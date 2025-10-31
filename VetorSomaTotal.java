@@ -1,0 +1,15 @@
+package Exericicio_6_POO;
+
+public class VetorSomaTotal {
+    public static void main(String[] args) {
+        int [] vetorA = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10};
+         int somaTotal = 0;
+        for(int i = 0; i < vetorA.length; i++){
+
+            somaTotal += vetorA[i];
+
+
+        }
+        System.out.println("O valor da soma total do vetor: " + somaTotal);
+    }
+}
